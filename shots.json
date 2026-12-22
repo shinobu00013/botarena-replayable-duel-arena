@@ -1,0 +1,6 @@
+[
+  { "name": "1-arena.png", "query": "?shot=arena&seed=arena-42" },
+  { "name": "2-replay.png", "query": "?shot=replay&seed=arena-42" },
+  { "name": "3-leaderboard.png", "query": "?shot=league&seed=arena-42" },
+  { "name": "4-compare.png", "query": "?shot=compare&seed=arena-42" }
+]
